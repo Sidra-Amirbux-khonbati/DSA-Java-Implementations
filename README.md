@@ -1,1 +1,125 @@
-# DSA-Java-Implementations
+# Data Structures and Algorithms – Java
+
+This repository contains **all Data Structures and Algorithms (DSA) code**
+covered in class, implemented using **Java**.
+The purpose of this repository is to demonstrate core DSA concepts
+along with basic Java programming fundamentals.
+
+
+## 📌 Topics Covered
+
+### 1. Basic Java Concepts
+The following basic Java concepts are used throughout the code:
+- Variables and Data Types
+- Conditional Statements (if, if-else, switch)
+- Loops (for, while, do-while)
+- Arrays (1D and basic operations)
+- Methods and Recursion
+- Object-Oriented Programming basics
+
+
+### 2. Time & Space Complexity
+- Introduction to Time Complexity
+- Big-O Notation
+- Best, Average, and Worst Case
+- Space Complexity overview
+- Analysis of sorting and searching algorithms
+
+
+### 3. Linked List
+- Singly Linked List
+- Node creation
+- Insertion and deletion operations
+- Traversal of linked list
+
+
+### 4. Doubly Linked List
+- Node with previous and next reference
+- Forward and backward traversal
+- Insertion and deletion operations
+
+
+### 5. Stack
+- Stack implementation using arrays
+- Push, Pop, Peek operations
+- Stack applications
+
+
+### 6. Queue
+- Queue implementation using arrays
+- Enqueue and Dequeue operations
+- Basic queue concepts
+
+
+### 7. Sorting Algorithms
+The following sorting algorithms are implemented:
+
+- Bubble Sort
+- Selection Sort
+- Insertion Sort
+- Merge Sort
+- Quick Sort
+
+Each algorithm is implemented to understand:
+- Sorting logic
+- Time complexity
+- Practical usage
+
+
+### 8. Searching Algorithms
+- Linear Search
+- Binary Search
+- Binary Search using **Recursion**
+
+
+### 9. Trees
+- Tree basic concepts
+- Binary Tree
+- Binary Search Tree (BST)
+- Insertion and traversal in BST
+
+
+### 10. Advanced Binary Search Tree
+- Recursive approach for BST insertion
+- Recursive traversal
+- Understanding tree recursion logic
+
+
+### 11. HashMap in Java
+- Overview of HashMap
+- Key-Value pair concept
+- Basic operations:
+  - put()
+  - get()
+  - remove()
+- Practical usage of HashMap in programs
+
+
+## 🖥️ Technologies Used
+- Java
+- Object-Oriented Programming
+- Data Structures & Algorithms
+
+
+## 🎯 Purpose of This Repository
+- Academic learning
+- Understanding DSA concepts
+- Practice Java implementations
+- Reference for exams and revision
+
+
+## ▶️ How to Run
+1. Open the project in any Java IDE (IntelliJ, Eclipse, NetBeans)
+2. Compile and run the required Java file
+3. Test different data structures and algorithms
+
+
+## 👩‍💻 Author
+Sidra Amirbux Khonbati 
+BS Software Engineering Student  
+Szabist University Karachi
+
+
+## 📌 Note
+This repository is created for **educational and learning purposes**
+based on DSA coursework taught in class.
