@@ -118,9 +118,11 @@ This graph/table summarizes the **Time and Space Complexity** of common algorith
 
 
 ## 👩‍💻 Developer
- Name: Sidra Amirbux Khonbati 
- Course: Data Structure & Algorithm  
- Szabist University Karachi
+ **Name:** Sidra Amirbux Khonbati. 
+ **Course:** Data Structure & Algorithm.
+ **Course Instructor:** Hamza Bin Jawed.
+ **Program:** BSSE.
+ **Szabist University Karachi**
 
 
 ## 📌 Note
