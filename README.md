@@ -84,15 +84,18 @@ Each algorithm is implemented to understand:
 - Recursive traversal
 - Understanding tree recursion logic
 
+# Time and Space Complexity Overview
 
-### 11. HashMap in Java
-- Overview of HashMap
-- Key-Value pair concept
-- Basic operations:
-  - put()
-  - get()
-  - remove()
-- Practical usage of HashMap in programs
+This graph/table summarizes the **Time and Space Complexity** of common algorithms and data structures.
+
+| Algorithm / Data Structure | Best Case Time | Average Case Time | Worst Case Time | Space Complexity |
+|----------------------------|----------------|-----------------|----------------|----------------|
+| **Quick Sort**             | O(n log n)     | O(n log n)       | O(n²)          | O(log n)       |
+| **Merge Sort**             | O(n log n)     | O(n log n)       | O(n log n)     | O(n)           |
+| **Binary Search**          | O(1)           | O(log n)         | O(log n)       | O(1)           |
+| **Binary Search Tree (BST)** | O(log n)      | O(log n)         | O(n)           | O(n)           |
+| **Linked List (Search)**   | O(1)           | O(n)             | O(n)           | O(n)           |
+| **Queue (Array / Linked)** | O(1) (Enqueue/Dequeue) | O(1)      | O(1)           | O(n)           |
 
 
 ## 🖥️ Technologies Used
@@ -114,10 +117,10 @@ Each algorithm is implemented to understand:
 3. Test different data structures and algorithms
 
 
-## 👩‍💻 Author
-Sidra Amirbux Khonbati 
-BS Software Engineering Student  
-Szabist University Karachi
+## 👩‍💻 Developer
+ Name: Sidra Amirbux Khonbati 
+ Course: Data Structure & Algorithm  
+ Szabist University Karachi
 
 
 ## 📌 Note
